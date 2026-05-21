@@ -1,0 +1,14 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Large files
+*.pth
+*.pt
+
+# OS
+.DS_Store
+Thumbs.db

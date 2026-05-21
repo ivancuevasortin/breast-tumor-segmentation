@@ -1,0 +1,2 @@
+experiment_name,model_type,encoder,loss_type,use_bbox_crop,bbox_margin,img_size,num_epochs,threshold,best_val_dice,test_dice_mean,test_dice_median,test_dice_std,test_iou_mean,test_iou_median,test_precision_mean,test_recall_mean,test_area_ratio_mean
+exp05_bbox_unetpp_effb3_bce_dice,unetplusplus,efficientnet-b3,bce_dice,True,200,512,100,0.5,0.861985445022583,0.8255601790216234,0.8358007669448853,0.07597064930814035,0.7096189075046115,0.7179190516471863,0.8732861121495564,0.8112789981895023,0.9611611915959253

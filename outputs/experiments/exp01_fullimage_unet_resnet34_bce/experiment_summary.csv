@@ -1,0 +1,2 @@
+experiment_name,model_type,encoder,loss_type,use_bbox_crop,bbox_margin,img_size,num_epochs,threshold,best_val_dice,test_dice_mean,test_dice_median,test_dice_std,test_iou_mean,test_iou_median,test_precision_mean,test_recall_mean,test_area_ratio_mean
+exp01_fullimage_unet_resnet34_bce,unet,resnet34,bce,False,,512,100,0.5,0.4072381556034088,0.3320496448651552,0.37288135290145874,0.31427032509748926,0.2453908145039214,0.2291666716337204,0.6257229282105612,0.36393480852460675,0.9048261956564825
